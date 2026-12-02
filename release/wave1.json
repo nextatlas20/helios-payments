@@ -1,0 +1,7 @@
+{
+  "release": "sdk5-wave1",
+  "services": [
+    {"name": "ledger-core", "version": "5.2.3"},
+    {"name": "settlement-batch", "version": "5.2.1"}
+  ]
+}
