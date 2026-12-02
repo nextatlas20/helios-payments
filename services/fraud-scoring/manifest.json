@@ -1,0 +1,8 @@
+{
+  "service": "fraud-scoring",
+  "owner": "dana-okafor",
+  "tier": "critical",
+  "sdk_version": "4.9.0",
+  "runtime": "python3.10",
+  "description": "fraud-scoring service of the helios payments platform"
+}

@@ -1,0 +1,8 @@
+{
+  "service": "statement-renderer",
+  "owner": "priya-nair",
+  "tier": "standard",
+  "sdk_version": "4.6.2",
+  "runtime": "python3.11",
+  "description": "statement-renderer service of the helios payments platform"
+}
