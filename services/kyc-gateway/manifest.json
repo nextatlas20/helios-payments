@@ -2,7 +2,7 @@
   "service": "kyc-gateway",
   "owner": "tomasz-wilk",
   "tier": "standard",
-  "sdk_version": "4.9.3",
+  "sdk_version": "5.3.0",
   "runtime": "python3.11",
   "description": "kyc-gateway service of the helios payments platform"
 }
