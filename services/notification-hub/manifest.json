@@ -1,0 +1,8 @@
+{
+  "service": "notification-hub",
+  "owner": "elena-marsh",
+  "tier": "standard",
+  "sdk_version": "4.5.0",
+  "runtime": "python3.10",
+  "description": "notification-hub service of the helios payments platform"
+}
